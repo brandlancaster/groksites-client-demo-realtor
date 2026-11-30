@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Larkholt Group | Real estate in Hollowmere</title>
+  <meta name="description" content="Sample website for The Larkholt Group, a fictional real estate team in the invented town of Hollowmere. A Grok Sites demo.">
+  <!-- DRAFT: remove the robots meta when a real business is ready to be indexed -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://gs-demo-realtor.pages.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Larkholt Group">
+  <meta property="og:title" content="The Larkholt Group | Real estate in Hollowmere">
+  <meta property="og:description" content="Sample website for The Larkholt Group, a fictional real estate team in the invented town of Hollowmere. A Grok Sites demo.">
+  <meta property="og:url" content="https://gs-demo-realtor.pages.dev/">
+  <meta property="og:image" content="https://gs-demo-realtor.pages.dev/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Larkholt Group | Real estate in Hollowmere">
+  <meta name="twitter:description" content="Sample website for The Larkholt Group, a fictional real estate team in the invented town of Hollowmere. A Grok Sites demo.">
+  <meta name="twitter:image" content="https://gs-demo-realtor.pages.dev/og-image.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&amp;family=Outfit:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="demo-banner">Demo site by <a href="https://gs-groksites.pages.dev">Grok Sites</a>. The Larkholt Group is a fictional business.</p>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect width="32" height="32" rx="7" fill="#2A463A"/>
+        <path d="M7.5 19.5 L16 10.5 L24.5 19.5" fill="none" stroke="#D4B483" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M11 19.6h10v5.2H11z" fill="none" stroke="#F3EEE5" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M15.2 21.4v3.4h1.6" fill="none" stroke="#D4B483" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+        <span class="logo-text"><strong>Larkholt</strong><span>The Group</span></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="visually-hidden">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="nav" id="menu" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="listings.html">Listings</a></li>
+          <li><a href="guides.html">Buy &amp; Sell</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-media">
+        <img src="images/willow-court.webp" alt="A stone and cedar house at sunset, used as a sample listing photograph." width="1280" height="720">
+      </div>
+      <div class="hero-inner">
+        <div class="wrap">
+          <p class="kicker">Hollowmere · Sample listings</p>
+          <h1>Find a place that feels like home.</h1>
+          <p class="lede">The Larkholt Group is a small team of real estate agents in Hollowmere — a fictional town created for this demo. Search the sample listings below, or get in touch to talk through a search.</p>
+          <div class="search-card">
+            <form class="search-grid" action="listings.html" method="get" role="search">
+              <div class="field">
+                <label for="q">Neighborhood</label>
+                <input id="q" name="q" type="search" placeholder="Hollowmere or a sample area">
+              </div>
+              <div class="field">
+                <label for="hero-beds">Beds</label>
+                <select id="hero-beds" name="beds">
+                  <option value="0">Any</option>
+                  <option value="2">2+</option>
+                  <option value="3">3+</option>
+                  <option value="4">4+</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="hero-type">Type</label>
+                <select id="hero-type" name="type">
+                  <option value="any">Any</option>
+                  <option value="house">House</option>
+                  <option value="townhouse">Townhouse</option>
+                  <option value="condo">Condo</option>
+                </select>
+              </div>
+              <button class="btn" type="submit">Search listings</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 4.5rem;">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Featured · Sample</p>
+          <h2>A few places to start.</h2>
+          <p class="lede">Every property on this site is sample data, written for the demo. A live listing feed can be connected when a real site launches.</p>
+        </div>
+        <div class="grid-3">
+        <div class="listing-wrap" data-price="875000" data-beds="4" data-type="house">
+          <a href="listing.html" aria-label="View sample listing for 42 Willow Court"><article class="card listing-card">
+            <div class="listing-photo">
+              <img src="images/willow-court.webp" alt="Sample home: a stone and cedar two-story house with a landscaped front garden at golden hour." width="1152" height="864" loading="lazy">
+              <span class="badge badge-photo">Sample</span>
+            </div>
+            <div class="card-body">
+              <p class="price">$875,000</p>
+              <h3 class="listing-addr">42 Willow Court</h3>
+              <p class="listing-meta">The Sycamores, Hollowmere</p>
+              <p class="listing-meta">4 bed · 3 bath · 2,840 sq ft · House</p>
+              <p class="listing-meta">Open the sample listing detail →</p>
+            </div>
+          </article></a>
+        </div>
+        <div class="listing-wrap" data-price="529000" data-beds="3" data-type="house">
+          <article class="card listing-card">
+            <div class="listing-photo">
+              <img src="images/millbridge.webp" alt="Sample home: an olive-green craftsman bungalow with a wide front porch and autumn trees." width="1152" height="864" loading="lazy">
+              <span class="badge badge-photo">Sample</span>
+            </div>
+            <div class="card-body">
+              <p class="price">$529,000</p>
+              <h3 class="listing-addr">9 Millbridge Lane</h3>
+              <p class="listing-meta">Millbridge, Hollowmere</p>
+              <p class="listing-meta">3 bed · 2 bath · 1,620 sq ft · House</p>
+              
+            </div>
+          </article>
+        </div>
+        <div class="listing-wrap" data-price="415000" data-beds="2" data-type="condo">
+          <article class="card listing-card">
+            <div class="listing-photo">
+              <img src="images/ridge-walk.webp" alt="Sample home: a contemporary tan-brick low-rise building with balconies and a planted courtyard." width="1152" height="864" loading="lazy">
+              <span class="badge badge-photo">Sample</span>
+            </div>
+            <div class="card-body">
+              <p class="price">$415,000</p>
+              <h3 class="listing-addr">200 Ridge Walk, Unit 4</h3>
+              <p class="listing-meta">Ridge Walk, Hollowmere</p>
+              <p class="listing-meta">2 bed · 2 bath · 1,140 sq ft · Condo</p>
+              
+            </div>
+          </article>
+        </div>
+        </div>
+        <div class="btn-row">
+          <a class="btn" href="listings.html">See all sample listings</a>
+          <a class="btn btn-outline" href="listing.html">Open a sample listing</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sage">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">How we help</p>
+          <h2>Buying or selling, with a clear next step.</h2>
+        </div>
+        <div class="grid-2">
+          <div class="feature">
+            <h3>Buy in Hollowmere</h3>
+            <p class="muted">We start with how you want to live — the street, the light, the budget — and then look at homes with you. Tours, offers and closing are explained in plain language, with no rush.</p>
+            <p><a href="guides.html#buy">Read the buyer guide</a></p>
+          </div>
+          <div class="feature">
+            <h3>Sell with a plan</h3>
+            <p class="muted">A home valuation is a conversation, not a pop-up number. We look at the property, talk through preparation, and only go to market when the plan feels right.</p>
+            <p><a href="guides.html#valuation">Request a sample valuation</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">The town</p>
+          <h2>Hollowmere, in brief.</h2>
+          <p class="lede">Hollowmere is an invented river-valley town created for this demo. The neighborhoods below are sample names, not real places.</p>
+        </div>
+        <div class="area-layout">
+          <ul class="place-list">
+            <li><strong>Millbridge</strong><span class="muted">Porch-front streets around the green, a short walk from the lane.</span></li>
+            <li><strong>The Sycamores</strong><span class="muted">Quieter roads under large trees, with a mix of mid-century and newer homes.</span></li>
+            <li><strong>West Hollow</strong><span class="muted">Townhouses and smaller lots closer to the shops on Millbridge Lane.</span></li>
+            <li><strong>Ridge Walk</strong><span class="muted">A low-rise residential court on the higher side of town.</span></li>
+            <li><strong>Riverbend</strong><span class="muted">Wider lots along a fictional river path, including a few larger homes.</span></li>
+          </ul>
+          <div class="map-placeholder" role="img" aria-label="Map placeholder for Hollowmere. A live map can be added when a site launches.">
+          <svg class="map-art" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M40 260 C120 240 160 200 250 210 C340 220 380 160 470 150 C540 142 580 180 620 170" fill="none" stroke="#7f927e" stroke-width="18" stroke-linecap="round" opacity="0.55"/>
+            <path d="M80 80 L110 320" fill="none" stroke="#cbbfa8" stroke-width="8"/>
+            <path d="M200 40 L230 360" fill="none" stroke="#cbbfa8" stroke-width="10"/>
+            <path d="M360 60 L340 360" fill="none" stroke="#cbbfa8" stroke-width="7"/>
+            <path d="M500 90 L530 340" fill="none" stroke="#cbbfa8" stroke-width="8"/>
+            <path d="M20 140 L620 120" fill="none" stroke="#bfb29a" stroke-width="9"/>
+            <path d="M30 220 L610 250" fill="none" stroke="#bfb29a" stroke-width="11"/>
+            <circle cx="220" cy="200" r="28" fill="#2A463A" opacity="0.85"/>
+            <circle cx="390" cy="160" r="18" fill="#A67C3D" opacity="0.85"/>
+            <circle cx="500" cy="230" r="16" fill="#2A463A" opacity="0.7"/>
+            <circle cx="140" cy="250" r="14" fill="#3A5C4C" opacity="0.8"/>
+            <text x="232" y="206" font-family="Outfit, sans-serif" font-size="13" fill="#FFFCF7">Millbridge</text>
+            <text x="410" y="155" font-family="Outfit, sans-serif" font-size="12" fill="#1C1814">The Sycamores</text>
+            <text x="518" y="226" font-family="Outfit, sans-serif" font-size="12" fill="#1C1814">Ridge Walk</text>
+            <text x="36" y="246" font-family="Outfit, sans-serif" font-size="12" fill="#1C1814">West Hollow</text>
+            <text x="430" y="300" font-family="Outfit, sans-serif" font-size="12" fill="#1C1814">Riverbend</text>
+          </svg>
+          <p class="map-caption">Map placeholder — a live map can be added when the site launches. Neighborhoods shown here are fictional sample names.</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sage">
+      <div class="wrap">
+        <figure class="quote">
+          <blockquote>“We felt guided, not rushed, and always knew what would happen next.”</blockquote>
+          <figcaption>Sample client quote, for demonstration only. Not a real review.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-forest">
+      <div class="wrap">
+        <p class="kicker">Get in touch</p>
+        <h2>Tell us what you’re looking for.</h2>
+        <p class="lede">This contact form is a sample — it shows a confirmation and does not send a message. On a live site, it would go to the team.</p>
+        <div class="btn-row">
+          <a class="btn btn-brass" href="contact.html">Contact the team</a>
+          <a class="btn btn-ghost" href="guides.html#valuation">Request a valuation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">The Larkholt Group</div>
+          <p>Independent real estate agents serving the fictional town of Hollowmere. This is a sample website, built to show what a Grok Sites project can look like.</p>
+        </div>
+        <div>
+          <h2>Visit</h2>
+          <p>18 Millbridge Lane<br>Hollowmere</p>
+          <p><a href="tel:+15550148">555-0148</a><br>
+          <a href="mailto:hello@larkholt.example.com">hello@larkholt.example.com</a></p>
+          <p>By appointment</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="listings.html">Sample listings</a></li>
+            <li><a href="listing.html">Sample listing detail</a></li>
+            <li><a href="guides.html">Buy &amp; sell</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p>&copy; <span data-year>2026</span> The Larkholt Group (fictional). Sample license # LH-1048.</p>
+        <p>Demo site by <a href="https://gs-groksites.pages.dev">Grok Sites</a>. The Larkholt Group is a fictional business.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
