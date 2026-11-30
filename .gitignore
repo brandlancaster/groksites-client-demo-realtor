@@ -1,0 +1,6 @@
+_preview/
+.DS_Store
+*.log
+node_modules/
+images/src/
+_build.py
