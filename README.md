@@ -28,7 +28,7 @@ Preview locally: `python3 -m http.server 8984` then open http://127.0.0.1:8984/
 
 ## How to edit
 
-- **Brand name, town, phone, email, address, sample license:** search across the `.html` files (and this README). The phone is `555-0148`, the email is `hello@larkholt.example.com`.
+- **Brand name, town, phone, email, address, sample license:** search across the `.html` files (and this README). The phone is `(555) 555-0148`, the email is `hello@larkholt.example.com`.
 - **Colors and type:** change the CSS variables and font stacks at the top of `styles.css`. Current palette is warm ivory, forest green and brass — not the Grok Sites navy.
 - **Sample listings:** the six cards are written in `listings.html` (and three are repeated on `index.html`). Each card uses `data-price`, `data-beds` and `data-type` for the filters. The detail page is `listing.html`.
 - **Forms:** both the contact form and the valuation form use the `sample-form` class in `script.js`. They show a confirmation only and **send nothing**. Connect a form service before any real launch.
@@ -38,7 +38,7 @@ Preview locally: `python3 -m http.server 8984` then open http://127.0.0.1:8984/
 ## Placeholders (all fictional / sample)
 
 - Business name, town (Hollowmere) and neighborhoods (Millbridge, The Sycamores, West Hollow, Ridge Walk, Riverbend)
-- Phone `555-0148`, email `hello@larkholt.example.com`, address 18 Millbridge Lane
+- Phone `(555) 555-0148`, email `hello@larkholt.example.com`, address 18 Millbridge Lane
 - Sample license # LH-1048
 - All listing prices, specs and photographs
 - The client quote on the home page (labeled “Sample”)
